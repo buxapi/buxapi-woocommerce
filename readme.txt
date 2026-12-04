@@ -29,7 +29,7 @@ Adds BuxAPI as a payment method. The customer is sent to a hosted checkout page,
 **What it cannot do**
 
 * Refunds. There is no refund endpoint. A refund is a transfer from your BuxAPI wallet to an address the customer gives you, and the plugin says so instead of pretending otherwise.
-* Monero, Dogecoin or any coin outside the list above. BuxAPI takes Bitcoin, Litecoin, and stablecoins and native coins on Base, Ethereum, Polygon, BNB Chain and Solana.
+* Monero, Dogecoin or any coin outside the list above. BuxAPI takes Bitcoin, Litecoin, ETH, BNB, SOL, and stablecoins on Base, Ethereum, Polygon, BNB Chain and Solana.
 
 == Installation ==
 

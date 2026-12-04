@@ -27,7 +27,7 @@ class BuxAPI_Gateway extends WC_Payment_Gateway {
 		$this->id                 = 'buxapi';
 		$this->method_title       = __( 'BuxAPI', 'buxapi-for-woocommerce' );
 		$this->method_description = __(
-			'Accept Bitcoin, Litecoin, and USDC, USDT, DAI and native coins on Base, Ethereum, Polygon, BNB Chain and Solana. The customer is sent to a hosted checkout page and the order is completed from a signed webhook.',
+			'Accept Bitcoin, Litecoin, ETH, BNB, SOL, and USDC, USDT and DAI on Base, Ethereum, Polygon, BNB Chain and Solana. The customer is sent to a hosted checkout page and the order is completed from a signed webhook.',
 			'buxapi-for-woocommerce'
 		);
 		$this->has_fields         = false;
